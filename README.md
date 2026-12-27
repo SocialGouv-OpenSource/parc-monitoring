@@ -2,6 +2,8 @@
 
 Surveillance gratuite du « up / down » d’une liste d’applications web, toutes les **5 minutes**, avec historique et tableau de bord sur **GitHub Pages**. Aucun serveur, aucun secret, aucune dépendance npm.
 
+**Tableau de bord en ligne :** [socialgouv-opensource.github.io/parc-monitoring](https://socialgouv-opensource.github.io/parc-monitoring/)
+
 ```
 targets.json (liste d'applications)
         │
@@ -34,6 +36,8 @@ GitHub Pages ne doit pas être reconstruit toutes les 5 minutes (limite souple d
 > La branche `data` est générée automatiquement : ne committez rien dedans et ne la protégez pas contre le force-push. `out/` et `snapshot/` sont des dossiers de travail locaux, ignorés par git.
 
 ## Mise en route
+
+Cette instance est déjà publiée depuis ce dépôt. Les étapes ci-dessous servent à déployer votre propre instance (fork ou nouveau dépôt), ou à reproduire le déploiement.
 
 1. **Créez un dépôt GitHub public** (par exemple `parc-monitoring`), sans README ni fichier généré.
 2. Poussez ce projet sur la branche `main` :

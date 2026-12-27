@@ -1,0 +1,79 @@
+name: Surveillance du parc
+
+# Toutes les 5 minutes (granularité minimale des cron GitHub Actions).
+# GitHub peut retarder ou regrouper les exécutions aux heures de pointe :
+# le tableau de bord affiche donc toujours l'heure réelle de la dernière vérification.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  # Premier passage immédiat, et à chaque modification du pipeline ou de la liste.
+  push:
+    branches: [main]
+    paths:
+      - "targets.json"
+      - "config.json"
+      - "scripts/**"
+      - ".github/workflows/monitor.yml"
+  workflow_dispatch:
+
+# Nécessaire pour republier la branche `data` avec le jeton du workflow.
+permissions:
+  contents: write
+
+# Une seule exécution à la fois : deux passages simultanés s'écraseraient
+# mutuellement l'historique (la branche data est réécrite à chaque fois).
+concurrency:
+  group: parc-monitoring-data
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    name: Vérifier les applications
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Récupérer l'historique (branche data)
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin data > /dev/null 2>&1; then
+            git clone --depth 1 --single-branch --branch data \
+              "https://github.com/${GITHUB_REPOSITORY}.git" snapshot
+            echo "Historique récupéré depuis la branche data."
+          else
+            echo "La branche data n'existe pas encore : premier passage."
+            mkdir -p snapshot
+          fi
+
+      - name: Vérifier les URLs et mettre à jour l'historique
+        run: >-
+          node scripts/monitor.mjs
+          --targets targets.json
+          --config config.json
+          --history snapshot
+          --out out
+
+      - name: Publier l'instantané sur la branche data
+        env:
+          DATA_PUSH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd out
+          git init -q -b data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "data: instantané $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          # La branche data ne contient qu'un commit « instantané » réécrit à
+          # chaque passage : pas de milliers de commits, l'historique est dans
+          # les fichiers JSON (daily.json + hourly/AAAA-MM.json).
+          git push --force \
+            "https://x-access-token:${DATA_PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" \
+            HEAD:data

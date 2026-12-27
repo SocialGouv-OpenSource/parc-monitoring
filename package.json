@@ -1,0 +1,15 @@
+{
+  "name": "parc-monitoring",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Surveillance gratuite de la disponibilité du parc applicatif : GitHub Actions + branche data + GitHub Pages.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "monitor": "node scripts/monitor.mjs --targets targets.json --config config.json --history snapshot --out out",
+    "preview": "node scripts/preview.mjs"
+  }
+}

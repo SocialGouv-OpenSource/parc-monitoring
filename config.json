@@ -1,0 +1,7 @@
+{
+  "timezone": "Europe/Paris",
+  "intervalMinutes": 5,
+  "timeoutMs": 10000,
+  "maxConcurrency": 8,
+  "retentionDays": 400
+}

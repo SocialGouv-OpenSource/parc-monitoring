@@ -1,0 +1,14 @@
+# Dépendances (le pipeline n'en a aucune, mais au cas où)
+node_modules/
+
+# Données locales générées par `npm run monitor` / `npm run preview`
+snapshot/
+out/
+.tmp/
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Captures de démonstration locales
+.preview/

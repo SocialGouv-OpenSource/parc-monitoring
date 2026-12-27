@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Parc applicatif · Disponibilité</title>
+    <meta
+      name="description"
+      content="Tableau de bord de disponibilité du parc applicatif : état courant, historique 90 jours et 12 mois, latence."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <script>
+      // Applique le thème mémorisé (ou la préférence système) avant le premier rendu.
+      (function () {
+        try {
+          var stored = window.localStorage.getItem('parc-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = stored === 'dark' || stored === 'light' ? stored : prefersDark ? 'dark' : 'light';
+          document.documentElement.dataset.theme = theme;
+        } catch (error) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="./assets/styles.css" />
+    <script src="./config.js"></script>
+    <script type="module" src="./assets/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#app-list">Aller aux applications</a>
+
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="./" aria-label="Parc applicatif — accueil">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2.5 12h4l2.4-6.2 4.2 12.4 2.6-6.2h5.8" />
+            </svg>
+          </span>
+          <span class="brand-text">Parc applicatif</span>
+          <span class="brand-tag">Monitoring</span>
+        </a>
+        <div class="topbar-actions">
+          <span id="freshness" class="freshness is-loading" role="status" aria-live="polite">
+            <span class="pulse-dot" aria-hidden="true"></span><span>Chargement…</span>
+          </span>
+          <button id="refresh-btn" class="icon-btn" type="button" aria-label="Actualiser les données" title="Actualiser les données">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M13.5 8a5.5 5.5 0 1 1-1.6-3.9" />
+              <path d="M13.5 2.5v3.2h-3.2" />
+            </svg>
+          </button>
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Changer de thème" title="Changer de thème"></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page">
+      <div id="banner" class="banner" role="status" hidden></div>
+
+      <section id="hero" class="hero is-loading" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="hero-orb" aria-hidden="true"><span></span></div>
+          <div>
+            <p class="eyebrow">Disponibilité des services</p>
+            <h1 id="hero-title">Chargement des données…</h1>
+            <p id="hero-subtitle" class="hero-subtitle">Récupération de l’état du parc applicatif.</p>
+          </div>
+        </div>
+        <div class="hero-stats" role="group" aria-label="Synthèse du parc">
+          <div class="hero-stat">
+            <span class="hero-stat-value tone-muted" id="stat-total">—</span>
+            <span class="hero-stat-label">Applications</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-value tone-muted" id="stat-up">—</span>
+            <span class="hero-stat-label">En ligne</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-value tone-muted" id="stat-down">—</span>
+            <span class="hero-stat-label">Indisponibles</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel overview-panel" aria-labelledby="global-heatmap-title">
+        <div class="panel-head panel-head-wrap">
+          <div>
+            <h2 id="global-heatmap-title">Disponibilité du parc</h2>
+            <p class="panel-subtitle">Jour par jour sur les 12 derniers mois</p>
+          </div>
+          <div id="global-legend" class="legend"></div>
+        </div>
+        <div id="global-heatmap" class="heatmap-container">
+          <p class="chart-empty">Chargement de l’historique…</p>
+        </div>
+      </section>
+
+      <section class="apps-section" aria-labelledby="apps-title">
+        <div class="section-head">
+          <h2 id="apps-title">Applications</h2>
+          <span id="apps-count" class="apps-count"></span>
+        </div>
+        <div id="app-list" class="app-list"></div>
+      </section>
+
+      <footer class="footer">
+        <p>
+          Vérifications automatiques via GitHub Actions · Données publiées sur la branche <code>data</code> ·
+          Site hébergé sur GitHub Pages
+        </p>
+      </footer>
+    </main>
+
+    <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="detail-title">
+      <div id="detail-content" class="detail-inner"></div>
+    </dialog>
+
+    <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  </body>
+</html>

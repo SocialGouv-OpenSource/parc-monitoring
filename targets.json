@@ -1,0 +1,9 @@
+{
+  "applications": [
+    {
+      "id": "egapro",
+      "name": "EGAPRO",
+      "url": "https://egapro.travail.gouv.fr/"
+    }
+  ]
+}

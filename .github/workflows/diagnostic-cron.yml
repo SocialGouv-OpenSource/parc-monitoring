@@ -1,0 +1,13 @@
+name: Diagnostic cron (temporaire)
+
+on:
+  schedule:
+    - cron: "* * * * *"
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Horodatage
+        run: echo "Déclenchement planifié reçu à $(date -u +%FT%TZ)"

@@ -1,12 +1,11 @@
 name: Surveillance du parc
 
-# Toutes les 5 minutes (granularité minimale des cron GitHub Actions), aux
-# minutes 3, 8, 13… pour éviter le pic de chargement du début d'heure.
-# GitHub peut malgré tout retarder ou regrouper les exécutions aux heures de
-# pointe : le tableau de bord affiche toujours l'heure réelle du dernier relevé.
+# Toutes les 5 minutes (granularité minimale des cron GitHub Actions).
+# GitHub peut retarder ou regrouper les exécutions aux heures de pointe :
+# le tableau de bord affiche donc toujours l'heure réelle de la dernière vérification.
 on:
   schedule:
-    - cron: "3-58/5 * * * *"
+    - cron: "*/5 * * * *"
   # Premier passage immédiat, et à chaque modification du pipeline ou de la liste.
   push:
     branches: [main]

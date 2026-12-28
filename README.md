@@ -133,7 +133,7 @@ Fichier [`config.json`](config.json) :
 | `retentionDays` | `400` | Jours d’historique conservés (7 à 3650). Couvre la heatmap de 12 mois. |
 | `userAgent` | automatique | Facultatif. Par défaut `parc-monitoring/1.0 (+URL du dépôt)`. |
 
-La planification est dans [`.github/workflows/monitor.yml`](.github/workflows/monitor.yml) : `cron: "3-58/5 * * * *"`, soit toutes les 5 minutes aux minutes 3, 8, 13… Le léger décalage par rapport au début d’heure évite le pic de chargement où GitHub retarde ou regroupe le plus les crons. Pour changer de fréquence, modifiez le cron **et** `intervalMinutes`. Le workflow utilise une `concurrency` de groupe pour ne jamais exécuter deux passages en parallèle (deux snapshots simultanés s’écraseraient).
+La planification est dans [`.github/workflows/monitor.yml`](.github/workflows/monitor.yml) : `cron: "*/5 * * * *"`. Pour changer de fréquence, modifiez le cron **et** `intervalMinutes`. Le workflow utilise une `concurrency` de groupe pour ne jamais exécuter deux passages en parallèle (deux snapshots simultanés s’écraseraient).
 
 ### Coût
 

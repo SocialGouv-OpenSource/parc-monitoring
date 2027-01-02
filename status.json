@@ -1,0 +1,1238 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T09:52:33.129Z",
+  "timezone": "Europe/Paris",
+  "intervalMinutes": 5,
+  "applications": [
+    {
+      "id": "6po",
+      "name": "6PO",
+      "url": "https://6po.strat-monitor.com/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1601,
+      "checkedAt": "2027-01-02T09:52:14.933Z",
+      "error": null
+    },
+    {
+      "id": "accolade",
+      "name": "ACCOLADE",
+      "url": "https://accolade.social.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 410,
+      "checkedAt": "2027-01-02T09:52:15.009Z",
+      "error": null
+    },
+    {
+      "id": "agata",
+      "name": "AGATA",
+      "url": "https://agata.sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 702,
+      "checkedAt": "2027-01-02T09:52:15.010Z",
+      "error": null
+    },
+    {
+      "id": "aides-jeunes",
+      "name": "AIDES JEUNES",
+      "url": "https://www.1jeune1solution.gouv.fr/mes-aides",
+      "status": "down",
+      "httpStatus": 403,
+      "latencyMs": 520,
+      "checkedAt": "2027-01-02T09:52:15.011Z",
+      "error": "Statut HTTP 403 inattendu (attendu : 200–399)"
+    },
+    {
+      "id": "annuaire-dares",
+      "name": "ANNUAIRE-DARES",
+      "url": "https://annuaire-dares.travail.gouv.fr/Consultation.aspx",
+      "status": "down",
+      "httpStatus": null,
+      "latencyMs": null,
+      "checkedAt": "2027-01-02T09:52:15.012Z",
+      "error": "Nom de domaine introuvable (ENOTFOUND)"
+    },
+    {
+      "id": "aqua-sise",
+      "name": "AQUA-SISE",
+      "url": "https://aquasise.sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 953,
+      "checkedAt": "2027-01-02T09:52:15.013Z",
+      "error": null
+    },
+    {
+      "id": "arhgos",
+      "name": "ARHGOS",
+      "url": "https://arhgos.ars.sante.fr/securite/login",
+      "status": "down",
+      "httpStatus": null,
+      "latencyMs": null,
+      "checkedAt": "2027-01-02T09:52:15.014Z",
+      "error": "Erreur de certificat ou de chiffrement TLS (UNABLE_TO_VERIFY_LEAF_SIGNATURE)"
+    },
+    {
+      "id": "basavi",
+      "name": "BASAVI",
+      "url": "https://annuaire.arretonslesviolences.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 2000,
+      "checkedAt": "2027-01-02T09:52:15.015Z",
+      "error": null
+    },
+    {
+      "id": "bd3c",
+      "name": "BD3C",
+      "url": "https://www.bdcc.travail.gouv.fr/",
+      "status": "down",
+      "httpStatus": null,
+      "latencyMs": null,
+      "checkedAt": "2027-01-02T09:52:15.420Z",
+      "error": "Nom de domaine introuvable (ENOTFOUND)"
+    },
+    {
+      "id": "biomed",
+      "name": "BIOMED",
+      "url": "https://biomed.sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 2067,
+      "checkedAt": "2027-01-02T09:52:15.465Z",
+      "error": null
+    },
+    {
+      "id": "biomed-portail-ouverture",
+      "name": "BIOMED – Portail ouverture",
+      "url": "https://ouverture.sante.gouv.fr/portail",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1983,
+      "checkedAt": "2027-01-02T09:52:15.533Z",
+      "error": null
+    },
+    {
+      "id": "c2s",
+      "name": "C2S",
+      "url": "https://www.complementaire-sante-solidaire.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1036,
+      "checkedAt": "2027-01-02T09:52:15.712Z",
+      "error": null
+    },
+    {
+      "id": "cdtn",
+      "name": "CDTN",
+      "url": "https://code.travail.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1744,
+      "checkedAt": "2027-01-02T09:52:15.786Z",
+      "error": null
+    },
+    {
+      "id": "chorus-dt",
+      "name": "CHORUS-DT",
+      "url": "https://chorus-dt.gouv.fr/login",
+      "status": "down",
+      "httpStatus": null,
+      "latencyMs": null,
+      "checkedAt": "2027-01-02T09:52:15.872Z",
+      "error": "Délai dépassé (10 s)"
+    },
+    {
+      "id": "codit-2",
+      "name": "CODIT-2",
+      "url": "https://codit.travail.gouv.fr/",
+      "status": "down",
+      "httpStatus": null,
+      "latencyMs": null,
+      "checkedAt": "2027-01-02T09:52:15.966Z",
+      "error": "Nom de domaine introuvable (ENOTFOUND)"
+    },
+    {
+      "id": "collecte-pro",
+      "name": "COLLECTE-PRO",
+      "url": "https://collecte-pro.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 2058,
+      "checkedAt": "2027-01-02T09:52:16.535Z",
+      "error": null
+    },
+    {
+      "id": "compteos",
+      "name": "COMPTEOS",
+      "url": "https://www.journal-officiel.gouv.fr/pages/osop-comptes/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1397,
+      "checkedAt": "2027-01-02T09:52:16.749Z",
+      "error": null
+    },
+    {
+      "id": "daccord",
+      "name": "DACCORD",
+      "url": "http://accords-gestion.travail.gouv.fr/GestionAccords/app/auth/login",
+      "status": "down",
+      "httpStatus": null,
+      "latencyMs": null,
+      "checkedAt": "2027-01-02T09:52:16.967Z",
+      "error": "Nom de domaine introuvable (ENOTFOUND)"
+    },
+    {
+      "id": "daccord-2",
+      "name": "DACCORD 2",
+      "url": "https://accords-depot.travail.gouv.fr/",
+      "status": "down",
+      "httpStatus": 503,
+      "latencyMs": 722,
+      "checkedAt": "2027-01-02T09:52:17.015Z",
+      "error": "Statut HTTP 503 inattendu (attendu : 200–399)"
+    },
+    {
+      "id": "daphne-espace-candidat",
+      "name": "DAPHNE – Espace candidat",
+      "url": "https://mtssf-concours.monespacecandidat.com/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1086,
+      "checkedAt": "2027-01-02T09:52:17.222Z",
+      "error": null
+    },
+    {
+      "id": "daphne-organisation",
+      "name": "DAPHNE – Organisation",
+      "url": "https://mtssf-concours-organisation.viatique.com/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 986,
+      "checkedAt": "2027-01-02T09:52:17.517Z",
+      "error": null
+    },
+    {
+      "id": "demat-miante",
+      "name": "DEMAT@MIANTE",
+      "url": "https://www.dematamiante.travail.gouv.fr/demat-amiante-frontend/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 946,
+      "checkedAt": "2027-01-02T09:52:17.530Z",
+      "error": null
+    },
+    {
+      "id": "demat-social",
+      "name": "Demat.social",
+      "url": "https://demat.social.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 903,
+      "checkedAt": "2027-01-02T09:52:17.533Z",
+      "error": null
+    },
+    {
+      "id": "di-dpi",
+      "name": "DI-DPI",
+      "url": "https://dpi.sante.gouv.fr/dpi-public-webapp/app/home",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 813,
+      "checkedAt": "2027-01-02T09:52:17.737Z",
+      "error": null
+    },
+    {
+      "id": "domifa",
+      "name": "DOMIFA",
+      "url": "https://domifa.fabrique.social.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1785,
+      "checkedAt": "2027-01-02T09:52:18.146Z",
+      "error": null
+    },
+    {
+      "id": "duerp",
+      "name": "DUERP",
+      "url": "https://dnum.sigma-rh.net/DNUM/login.aspx",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 404,
+      "checkedAt": "2027-01-02T09:52:18.309Z",
+      "error": null
+    },
+    {
+      "id": "e-fsm",
+      "name": "e-FSM",
+      "url": "https://efsm.pjm.social.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 366,
+      "checkedAt": "2027-01-02T09:52:18.436Z",
+      "error": null
+    },
+    {
+      "id": "e-mjpm",
+      "name": "E-MJPM",
+      "url": "https://emjpm.pjm.social.gouv.fr/",
+      "status": "down",
+      "httpStatus": null,
+      "latencyMs": null,
+      "checkedAt": "2027-01-02T09:52:18.476Z",
+      "error": "Erreur réseau (HPE_INVALID_HEADER_TOKEN)"
+    },
+    {
+      "id": "egapro",
+      "name": "EGAPRO",
+      "url": "https://egapro.travail.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1051,
+      "checkedAt": "2027-01-02T09:52:18.502Z",
+      "error": null
+    },
+    {
+      "id": "eps",
+      "name": "EPS",
+      "url": "https://eps.sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 624,
+      "checkedAt": "2027-01-02T09:52:18.551Z",
+      "error": null
+    },
+    {
+      "id": "evote-fonction-publique",
+      "name": "EVOTE Fonction publique",
+      "url": "https://electionsprofessionnelles2026.social.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1852,
+      "checkedAt": "2027-01-02T09:52:18.594Z",
+      "error": null
+    },
+    {
+      "id": "helios",
+      "name": "Helios",
+      "url": "https://www.helios.ars.sante.fr/",
+      "status": "down",
+      "httpStatus": 503,
+      "latencyMs": 776,
+      "checkedAt": "2027-01-02T09:52:18.713Z",
+      "error": "Statut HTTP 503 inattendu (attendu : 200–399)"
+    },
+    {
+      "id": "mandoline",
+      "name": "MANDOLINE",
+      "url": "https://mandoline.social.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 630,
+      "checkedAt": "2027-01-02T09:52:18.802Z",
+      "error": null
+    },
+    {
+      "id": "mars-elections-professionelles",
+      "name": "MARS - ELECTIONS PROFESSIONELLES",
+      "url": "https://www.elections-professionnelles.travail.gouv.fr/",
+      "status": "down",
+      "httpStatus": 403,
+      "latencyMs": 1502,
+      "checkedAt": "2027-01-02T09:52:18.924Z",
+      "error": "Statut HTTP 403 inattendu (attendu : 200–399)"
+    },
+    {
+      "id": "mars-plateforme-pve-legacy",
+      "name": "MARS - PLATEFORME PVE LEGACY",
+      "url": "https://teletransmission.elections-professionnelles.travail.gouv.fr/",
+      "status": "down",
+      "httpStatus": null,
+      "latencyMs": null,
+      "checkedAt": "2027-01-02T09:52:19.175Z",
+      "error": "Erreur de certificat ou de chiffrement TLS (ERR_SSL_SSL/TLS_ALERT_HANDSHAKE_FAILURE)"
+    },
+    {
+      "id": "mars-si-depot",
+      "name": "MARS - SI DEPOT",
+      "url": "https://www.representativite-syndicale.travail.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1134,
+      "checkedAt": "2027-01-02T09:52:19.432Z",
+      "error": null
+    },
+    {
+      "id": "medimed-dm",
+      "name": "MEDIMED-DM",
+      "url": "https://medimeddm.sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1217,
+      "checkedAt": "2027-01-02T09:52:19.490Z",
+      "error": null
+    },
+    {
+      "id": "medle",
+      "name": "MEDLé",
+      "url": "https://medle.sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1308,
+      "checkedAt": "2027-01-02T09:52:19.554Z",
+      "error": null
+    },
+    {
+      "id": "monsuivisocial",
+      "name": "Monsuivisocial",
+      "url": "https://monsuivisocial.incubateur.anct.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1653,
+      "checkedAt": "2027-01-02T09:52:19.932Z",
+      "error": null
+    },
+    {
+      "id": "odr",
+      "name": "ODR",
+      "url": "https://odr.travail.gouv.fr/ODR.aspx",
+      "status": "down",
+      "httpStatus": null,
+      "latencyMs": null,
+      "checkedAt": "2027-01-02T09:52:20.426Z",
+      "error": "Nom de domaine introuvable (ENOTFOUND)"
+    },
+    {
+      "id": "onvs",
+      "name": "ONVS",
+      "url": "https://dgos-onvs.sante.gouv.fr/",
+      "status": "down",
+      "httpStatus": null,
+      "latencyMs": null,
+      "checkedAt": "2027-01-02T09:52:20.446Z",
+      "error": "Connexion refusée (ECONNREFUSED)"
+    },
+    {
+      "id": "optima-prism",
+      "name": "OPTIMA-PRISM",
+      "url": "https://d4p-acton-mso-prod.acton-bi.com/mso/hub/",
+      "status": "down",
+      "httpStatus": null,
+      "latencyMs": null,
+      "checkedAt": "2027-01-02T09:52:20.567Z",
+      "error": "Délai dépassé (10 s)"
+    },
+    {
+      "id": "orobnat",
+      "name": "OROBNAT",
+      "url": "https://orobnat.sante.gouv.fr/orobnat/afficherPage.do?methode=menu&usd=AEP&idRegion=11",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 786,
+      "checkedAt": "2027-01-02T09:52:20.657Z",
+      "error": null
+    },
+    {
+      "id": "pegase",
+      "name": "PEGASE",
+      "url": "https://pegase.elisecloud.com/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 2068,
+      "checkedAt": "2027-01-02T09:52:20.707Z",
+      "error": null
+    },
+    {
+      "id": "peps",
+      "name": "PEPS",
+      "url": "https://peps.social.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1234,
+      "checkedAt": "2027-01-02T09:52:20.766Z",
+      "error": null
+    },
+    {
+      "id": "petp",
+      "name": "PETP",
+      "url": "https://www.demarches-simplifiees.fr/commencer/declaration-programme-etp",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1160,
+      "checkedAt": "2027-01-02T09:52:20.863Z",
+      "error": null
+    },
+    {
+      "id": "pharma-si",
+      "name": "PHARMA-SI",
+      "url": "https://pharma-si.ars.sante.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1868,
+      "checkedAt": "2027-01-02T09:52:20.969Z",
+      "error": null
+    },
+    {
+      "id": "portail-des-concours-fph",
+      "name": "PORTAIL-DES-CONCOURS-FPH",
+      "url": "https://www.concours-fph.ars.sante.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 603,
+      "checkedAt": "2027-01-02T09:52:21.443Z",
+      "error": null
+    },
+    {
+      "id": "portail-etablissement-e-cars",
+      "name": "Portail Etablissement e-CARS",
+      "url": "https://portail-etablissement.sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1572,
+      "checkedAt": "2027-01-02T09:52:21.585Z",
+      "error": null
+    },
+    {
+      "id": "poss-portail-d-offres-de-service-sanitaire",
+      "name": "POSS-PORTAIL-D-OFFRES-DE-SERVICE-SANITAIRE",
+      "url": "https://www.service-sanitaire.fr/",
+      "status": "down",
+      "httpStatus": null,
+      "latencyMs": null,
+      "checkedAt": "2027-01-02T09:52:22.000Z",
+      "error": "Délai de connexion dépassé (ETIMEDOUT)"
+    },
+    {
+      "id": "ptt-mes-demarches-travail",
+      "name": "PTT-Mes Démarches Travail",
+      "url": "https://mesdemarches.travail.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1103,
+      "checkedAt": "2027-01-02T09:52:22.023Z",
+      "error": null
+    },
+    {
+      "id": "sam-fm",
+      "name": "SAM-FM",
+      "url": "https://www.samfm.net/samfmsocialgouv/app_myservices/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1041,
+      "checkedAt": "2027-01-02T09:52:22.046Z",
+      "error": null
+    },
+    {
+      "id": "sante-habitat",
+      "name": "SANTE-HABITAT",
+      "url": "https://www.sante-habitat.sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 434,
+      "checkedAt": "2027-01-02T09:52:22.606Z",
+      "error": null
+    },
+    {
+      "id": "si-amiante",
+      "name": "SI-AMIANTE",
+      "url": "https://si-amiante.sante.gouv.fr/amiante-web/app/home",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 353,
+      "checkedAt": "2027-01-02T09:52:22.775Z",
+      "error": null
+    },
+    {
+      "id": "si-autorisations",
+      "name": "SI-AUTORISATIONS",
+      "url": "https://si-autorisations.sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 382,
+      "checkedAt": "2027-01-02T09:52:22.838Z",
+      "error": null
+    },
+    {
+      "id": "si-hono-site-web",
+      "name": "SI-Hono Site Web",
+      "url": "https://honorabilite.social.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 407,
+      "checkedAt": "2027-01-02T09:52:23.041Z",
+      "error": null
+    },
+    {
+      "id": "si-honorabilite-portail-demande",
+      "name": "SI-Honorabilité – Portail Demande",
+      "url": "https://portail-demande.honorabilite.social.gouv.fr/connexion",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 369,
+      "checkedAt": "2027-01-02T09:52:23.087Z",
+      "error": null
+    },
+    {
+      "id": "si-honorabilite-portail-depose",
+      "name": "SI-Honorabilité – Portail Dépose",
+      "url": "https://portail-honorabilite-depose.social.gouv.fr/connexion/login",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 507,
+      "checkedAt": "2027-01-02T09:52:23.127Z",
+      "error": null
+    },
+    {
+      "id": "si-honorabilite-portail-retour",
+      "name": "SI-Honorabilité – Portail Retour",
+      "url": "https://portail-honorabilite-retour.social.gouv.fr/connexion/login",
+      "status": "down",
+      "httpStatus": null,
+      "latencyMs": null,
+      "checkedAt": "2027-01-02T09:52:23.129Z",
+      "error": "Délai dépassé (10 s)"
+    },
+    {
+      "id": "si-lav",
+      "name": "SI-LAV",
+      "url": "https://silav.sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1067,
+      "checkedAt": "2027-01-02T09:52:23.157Z",
+      "error": null
+    },
+    {
+      "id": "si-psi-2",
+      "name": "SI-PSI-2",
+      "url": "https://www.sipsi.travail.gouv.fr/auth/login",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 631,
+      "checkedAt": "2027-01-02T09:52:23.220Z",
+      "error": null
+    },
+    {
+      "id": "si-rc-2",
+      "name": "SI-RC-2",
+      "url": "https://www.telerc.travail.gouv.fr/accueil",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 417,
+      "checkedAt": "2027-01-02T09:52:23.448Z",
+      "error": null
+    },
+    {
+      "id": "si-reclamations",
+      "name": "SI-RECLAMATIONS",
+      "url": "https://sirec.ars.sante.fr/sirec/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 495,
+      "checkedAt": "2027-01-02T09:52:23.456Z",
+      "error": null
+    },
+    {
+      "id": "si-rp-2-candidature",
+      "name": "SI-RP-2-CANDIDATURE",
+      "url": "https://candidature.representativite-patronale.travail.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 390,
+      "checkedAt": "2027-01-02T09:52:23.634Z",
+      "error": null
+    },
+    {
+      "id": "si-rp-2-portail",
+      "name": "SI-RP-2-PORTAIL",
+      "url": "https://representativite-patronale.travail.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 406,
+      "checkedAt": "2027-01-02T09:52:23.851Z",
+      "error": null
+    },
+    {
+      "id": "si-vss",
+      "name": "SI-VSS",
+      "url": "https://sivss.sante.fr/",
+      "status": "down",
+      "httpStatus": 403,
+      "latencyMs": 374,
+      "checkedAt": "2027-01-02T09:52:23.865Z",
+      "error": "Statut HTTP 403 inattendu (attendu : 200–399)"
+    },
+    {
+      "id": "siapadd",
+      "name": "SIAPADD",
+      "url": "https://siapadd.sante.gouv.fr/",
+      "status": "down",
+      "httpStatus": 503,
+      "latencyMs": 374,
+      "checkedAt": "2027-01-02T09:52:23.951Z",
+      "error": "Statut HTTP 503 inattendu (attendu : 200–399)"
+    },
+    {
+      "id": "sibc-gfd",
+      "name": "SIBC – GFD",
+      "url": "https://gfd.ars.isoftcloud.cloud/portail",
+      "status": "down",
+      "httpStatus": 403,
+      "latencyMs": 598,
+      "checkedAt": "2027-01-02T09:52:24.024Z",
+      "error": "Statut HTTP 403 inattendu (attendu : 200–399)"
+    },
+    {
+      "id": "sicle",
+      "name": "SICLE",
+      "url": "https://sicle.sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 994,
+      "checkedAt": "2027-01-02T09:52:24.224Z",
+      "error": null
+    },
+    {
+      "id": "siicea",
+      "name": "SIICEA",
+      "url": "https://siicea.ars.sante.fr/si-ice/",
+      "status": "down",
+      "httpStatus": 403,
+      "latencyMs": 530,
+      "checkedAt": "2027-01-02T09:52:24.240Z",
+      "error": "Statut HTTP 403 inattendu (attendu : 200–399)"
+    },
+    {
+      "id": "sirano",
+      "name": "SIRANO",
+      "url": "https://sirano.sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 394,
+      "checkedAt": "2027-01-02T09:52:24.257Z",
+      "error": null
+    },
+    {
+      "id": "sirena",
+      "name": "SIRENA",
+      "url": "https://sirena-sante.social.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 816,
+      "checkedAt": "2027-01-02T09:52:24.325Z",
+      "error": null
+    },
+    {
+      "id": "siriph2g",
+      "name": "SIRIPH2G",
+      "url": "https://siriph.sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 750,
+      "checkedAt": "2027-01-02T09:52:24.622Z",
+      "error": null
+    },
+    {
+      "id": "sise-eaux-administration",
+      "name": "SISE-EAUX Administration",
+      "url": "https://siseadmin.sante.gouv.fr/siseadmin/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1161,
+      "checkedAt": "2027-01-02T09:52:24.652Z",
+      "error": null
+    },
+    {
+      "id": "sise-eaux-internet-baignades",
+      "name": "SISE-EAUX Internet Baignades",
+      "url": "https://baignades.sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 865,
+      "checkedAt": "2027-01-02T09:52:24.770Z",
+      "error": null
+    },
+    {
+      "id": "site-arretons-les-violences",
+      "name": "SITE-ARRETONS-LES-VIOLENCES",
+      "url": "https://arretonslesviolences.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 552,
+      "checkedAt": "2027-01-02T09:52:25.141Z",
+      "error": null
+    },
+    {
+      "id": "site-ars",
+      "name": "SITE-ARS",
+      "url": "https://www.ars.sante.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 316,
+      "checkedAt": "2027-01-02T09:52:25.218Z",
+      "error": null
+    },
+    {
+      "id": "site-bulletins-officiels",
+      "name": "SITE-BULLETINS-OFFICIELS",
+      "url": "https://bulletins-officiels.social.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 381,
+      "checkedAt": "2027-01-02T09:52:25.371Z",
+      "error": null
+    },
+    {
+      "id": "site-ciivise",
+      "name": "SITE-CIIVISE",
+      "url": "https://ciivise.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 487,
+      "checkedAt": "2027-01-02T09:52:25.533Z",
+      "error": null
+    },
+    {
+      "id": "site-cnrts",
+      "name": "SITE-CNRTS",
+      "url": "https://travailsocial.metiers-formations.solidarites-sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 388,
+      "checkedAt": "2027-01-02T09:52:25.636Z",
+      "error": null
+    },
+    {
+      "id": "site-cns",
+      "name": "SITE-CNS",
+      "url": "https://cns.sante.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 515,
+      "checkedAt": "2027-01-02T09:52:25.693Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-auvergne-rhone-alpes",
+      "name": "SITE-DREETS – Auvergne-Rhône-Alpes",
+      "url": "https://auvergne-rhone-alpes.dreets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 641,
+      "checkedAt": "2027-01-02T09:52:25.752Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-bourgogne-franche-comte",
+      "name": "SITE-DREETS – Bourgogne-Franche-Comté",
+      "url": "https://bourgogne-franche-comte.dreets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 576,
+      "checkedAt": "2027-01-02T09:52:25.813Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-bretagne",
+      "name": "SITE-DREETS – Bretagne",
+      "url": "https://bretagne.dreets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 775,
+      "checkedAt": "2027-01-02T09:52:25.874Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-centre-val-de-loire",
+      "name": "SITE-DREETS – Centre-Val de Loire",
+      "url": "https://centre-val-de-loire.dreets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 472,
+      "checkedAt": "2027-01-02T09:52:26.020Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-corse",
+      "name": "SITE-DREETS – Corse",
+      "url": "https://corse.dreets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 620,
+      "checkedAt": "2027-01-02T09:52:26.023Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-grand-est",
+      "name": "SITE-DREETS – Grand Est",
+      "url": "https://grand-est.dreets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 514,
+      "checkedAt": "2027-01-02T09:52:26.208Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-guadeloupe",
+      "name": "SITE-DREETS – Guadeloupe",
+      "url": "https://guadeloupe.deets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 554,
+      "checkedAt": "2027-01-02T09:52:26.389Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-guyane",
+      "name": "SITE-DREETS – Guyane",
+      "url": "https://guyane.deets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 549,
+      "checkedAt": "2027-01-02T09:52:26.393Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-hauts-de-france",
+      "name": "SITE-DREETS – Hauts-de-France",
+      "url": "https://hauts-de-france.dreets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 583,
+      "checkedAt": "2027-01-02T09:52:26.492Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-ile-de-france",
+      "name": "SITE-DREETS – Île-de-France",
+      "url": "https://idf.drieets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 531,
+      "checkedAt": "2027-01-02T09:52:26.643Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-la-reunion",
+      "name": "SITE-DREETS – La Réunion",
+      "url": "https://reunion.deets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 747,
+      "checkedAt": "2027-01-02T09:52:26.649Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-martinique",
+      "name": "SITE-DREETS – Martinique",
+      "url": "https://martinique.deets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 919,
+      "checkedAt": "2027-01-02T09:52:26.722Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-mayotte",
+      "name": "SITE-DREETS – Mayotte",
+      "url": "https://mayotte.deets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 539,
+      "checkedAt": "2027-01-02T09:52:26.942Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-national",
+      "name": "SITE-DREETS – National",
+      "url": "https://dreets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 487,
+      "checkedAt": "2027-01-02T09:52:26.944Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-normandie",
+      "name": "SITE-DREETS – Normandie",
+      "url": "https://normandie.dreets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 616,
+      "checkedAt": "2027-01-02T09:52:27.076Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-nouvelle-aquitaine",
+      "name": "SITE-DREETS – Nouvelle-Aquitaine",
+      "url": "https://nouvelle-aquitaine.dreets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 541,
+      "checkedAt": "2027-01-02T09:52:27.174Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-occitanie",
+      "name": "SITE-DREETS – Occitanie",
+      "url": "https://occitanie.dreets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 431,
+      "checkedAt": "2027-01-02T09:52:27.397Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-pays-de-la-loire",
+      "name": "SITE-DREETS – Pays de la Loire",
+      "url": "https://pays-de-la-loire.dreets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 428,
+      "checkedAt": "2027-01-02T09:52:27.432Z",
+      "error": null
+    },
+    {
+      "id": "site-dreets-provence-alpes-cote-d-azur",
+      "name": "SITE-DREETS – Provence-Alpes-Côte d'Azur",
+      "url": "https://paca.dreets.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 381,
+      "checkedAt": "2027-01-02T09:52:27.482Z",
+      "error": null
+    },
+    {
+      "id": "site-egalite-femmes-hommes",
+      "name": "SITE-EGALITE-FEMMES-HOMMES",
+      "url": "https://egalite-femmes-hommes.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 409,
+      "checkedAt": "2027-01-02T09:52:27.641Z",
+      "error": null
+    },
+    {
+      "id": "site-handicap",
+      "name": "SITE-HANDICAP",
+      "url": "https://handicap.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 507,
+      "checkedAt": "2027-01-02T09:52:27.692Z",
+      "error": null
+    },
+    {
+      "id": "site-hce",
+      "name": "SITE-HCE",
+      "url": "https://www.haut-conseil-egalite.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 661,
+      "checkedAt": "2027-01-02T09:52:27.715Z",
+      "error": null
+    },
+    {
+      "id": "site-hcfea",
+      "name": "SITE-HCFEA",
+      "url": "https://hcfea.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 375,
+      "checkedAt": "2027-01-02T09:52:27.828Z",
+      "error": null
+    },
+    {
+      "id": "site-igas",
+      "name": "SITE-IGAS",
+      "url": "https://igas.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 391,
+      "checkedAt": "2027-01-02T09:52:27.860Z",
+      "error": null
+    },
+    {
+      "id": "site-ivg",
+      "name": "SITE-IVG",
+      "url": "https://ivg.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 546,
+      "checkedAt": "2027-01-02T09:52:27.863Z",
+      "error": null
+    },
+    {
+      "id": "site-liste-noire",
+      "name": "SITE-LISTE-NOIRE",
+      "url": "https://liste-noire.travail-emploi.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 503,
+      "checkedAt": "2027-01-02T09:52:28.050Z",
+      "error": null
+    },
+    {
+      "id": "site-sante-refonte-ondine",
+      "name": "SITE-SANTE (refonte ONDINE)",
+      "url": "https://sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 347,
+      "checkedAt": "2027-01-02T09:52:28.198Z",
+      "error": null
+    },
+    {
+      "id": "site-solidarites",
+      "name": "SITE-SOLIDARITES",
+      "url": "https://solidarites.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 496,
+      "checkedAt": "2027-01-02T09:52:28.203Z",
+      "error": null
+    },
+    {
+      "id": "site-travail-emploi",
+      "name": "SITE-TRAVAIL-EMPLOI",
+      "url": "https://travail-emploi.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 489,
+      "checkedAt": "2027-01-02T09:52:28.250Z",
+      "error": null
+    },
+    {
+      "id": "site-travail-sante-solidarites",
+      "name": "SITE-TRAVAIL-SANTE-SOLIDARITES",
+      "url": "https://travail-sante-solidarites.gouv.fr/",
+      "status": "down",
+      "httpStatus": 403,
+      "latencyMs": 1077,
+      "checkedAt": "2027-01-02T09:52:28.376Z",
+      "error": "Statut HTTP 403 inattendu (attendu : 200–399)"
+    },
+    {
+      "id": "solarhs",
+      "name": "SOLARHS",
+      "url": "https://ars.talent-soft.com/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1018,
+      "checkedAt": "2027-01-02T09:52:28.409Z",
+      "error": null
+    },
+    {
+      "id": "solidweb",
+      "name": "SOLIDWEB",
+      "url": "https://solid-control.mymobility.io/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 403,
+      "checkedAt": "2027-01-02T09:52:28.546Z",
+      "error": null
+    },
+    {
+      "id": "srdt",
+      "name": "SRDT",
+      "url": "https://web-srdt.fabrique.social.gouv.fr/",
+      "status": "down",
+      "httpStatus": null,
+      "latencyMs": null,
+      "checkedAt": "2027-01-02T09:52:28.553Z",
+      "error": "Nom de domaine introuvable (ENOTFOUND)"
+    },
+    {
+      "id": "star",
+      "name": "STAR",
+      "url": "https://mas-gestion.ligeo-archives.com/",
+      "status": "down",
+      "httpStatus": null,
+      "latencyMs": null,
+      "checkedAt": "2027-01-02T09:52:28.588Z",
+      "error": "Nom de domaine introuvable (ENOTFOUND)"
+    },
+    {
+      "id": "stars-fir",
+      "name": "STARS FIR",
+      "url": "https://www.stars-fir.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1883,
+      "checkedAt": "2027-01-02T09:52:28.700Z",
+      "error": null
+    },
+    {
+      "id": "stars-sanitaire",
+      "name": "STARS-SANITAIRE",
+      "url": "https://santegouv-idp.board.com/",
+      "status": "down",
+      "httpStatus": 403,
+      "latencyMs": 581,
+      "checkedAt": "2027-01-02T09:52:28.740Z",
+      "error": "Statut HTTP 403 inattendu (attendu : 200–399)"
+    },
+    {
+      "id": "suricate",
+      "name": "SURICATE",
+      "url": "https://app.telealerte.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1414,
+      "checkedAt": "2027-01-02T09:52:28.899Z",
+      "error": null
+    },
+    {
+      "id": "tessadoc",
+      "name": "TESSADOC",
+      "url": "https://portail.tessadoc.social.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1032,
+      "checkedAt": "2027-01-02T09:52:28.950Z",
+      "error": null
+    },
+    {
+      "id": "tpe-si-candidature",
+      "name": "TPE-SI-CANDIDATURE",
+      "url": "https://candidature-tpe.travail.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 555,
+      "checkedAt": "2027-01-02T09:52:29.321Z",
+      "error": null
+    },
+    {
+      "id": "transparence-sante-entreprises",
+      "name": "TRANSPARENCE-SANTE-ENTREPRISES",
+      "url": "https://www.transparence.sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1271,
+      "checkedAt": "2027-01-02T09:52:29.427Z",
+      "error": null
+    },
+    {
+      "id": "vadim",
+      "name": "VADIM",
+      "url": "https://vadim.sante.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1216,
+      "checkedAt": "2027-01-02T09:52:29.453Z",
+      "error": null
+    },
+    {
+      "id": "vao",
+      "name": "VAO",
+      "url": "https://vao.social.gouv.fr/",
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 643,
+      "checkedAt": "2027-01-02T09:52:29.877Z",
+      "error": null
+    }
+  ]
+}
